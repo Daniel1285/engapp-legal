@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EngApp — Legal</title>
 <link rel="icon" href="./favicon.png">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="he" href="./he/">
 <style>
   :root {
     --ground: #ffffff; --ink: #1a1a2e; --ink-soft: #4a4a63;
@@ -41,10 +43,13 @@
   }
   .card-icon svg { width: 18px; height: 18px; display: block; }
   .card-text { flex: 1; min-width: 0; }
+  .lang { text-align: end; font-size: 14px; margin: 0 0 16px; }
+  .lang a { color: var(--brand); }
 </style>
 </head>
 <body>
 <div class="wrap">
+  <nav class="lang"><a href="./he/" hreflang="he" lang="he">עברית</a></nav>
   <h1>EngApp</h1>
   <p>Everything you need to know about your privacy, your account, and using EngApp.</p>
   <a class="card" href="./privacy.html">
