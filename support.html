@@ -37,14 +37,17 @@
     border: 1px solid var(--line); border-radius: 8px;
   }
   .contact a { font-weight: 600; font-size: 17px; }
-  .lang { text-align: end; font-size: 14px; margin: 0 0 16px; }
+  .lang { text-align: center; margin: 32px 0 0; }
+  .lang a {
+    display: inline-block; padding: 8px 18px; border: 1px solid var(--line); border-radius: 999px;
+    font-size: 14px; font-weight: 600; color: var(--brand); text-decoration: none; background: var(--surface);
+  }
+  .lang a:hover { border-color: var(--brand); }
   footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-soft); }
 </style>
 </head>
 <body>
 <div class="wrap">
-
-<nav class="lang"><a href="./he/support.html" hreflang="he" lang="he">עברית</a></nav>
 
 <h1>Support</h1>
 <p class="meta">EngApp</p>
@@ -79,6 +82,8 @@
 <footer>
   <a href="./">EngApp</a> &middot; <a href="./privacy.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Service</a>
 </footer>
+
+<nav class="lang"><a href="./he/support.html" hreflang="he" lang="he">עברית</a></nav>
 
 </div>
 </body>

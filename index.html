@@ -43,13 +43,16 @@
   }
   .card-icon svg { width: 18px; height: 18px; display: block; }
   .card-text { flex: 1; min-width: 0; }
-  .lang { text-align: end; font-size: 14px; margin: 0 0 16px; }
-  .lang a { color: var(--brand); }
+  .lang { text-align: center; margin: 32px 0 0; }
+  .lang a {
+    display: inline-block; padding: 8px 18px; border: 1px solid var(--line); border-radius: 999px;
+    font-size: 14px; font-weight: 600; color: var(--brand); text-decoration: none; background: var(--surface);
+  }
+  .lang a:hover { border-color: var(--brand); }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <nav class="lang"><a href="./he/" hreflang="he" lang="he">עברית</a></nav>
   <h1>EngApp</h1>
   <p>Everything you need to know about your privacy, your account, and using EngApp.</p>
   <a class="card" href="./privacy.html">
@@ -68,6 +71,7 @@
     <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 17v.01"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.7-2.5 2-2.5 4"/></svg></span>
     <span class="card-text">Support<span>Contact us about sign-in, billing, bugs and feedback</span></span>
   </a>
+  <nav class="lang"><a href="./he/" hreflang="he" lang="he">עברית</a></nav>
 </div>
 </body>
 </html>

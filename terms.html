@@ -34,14 +34,17 @@
   a { color: var(--brand); }
   .todo { border-left: 3px solid #d97706; background: #fef3c7; color: #78350f; padding: 14px 16px; border-radius: 6px; margin: 20px 0; }
   @media (prefers-color-scheme: dark) { .todo { background: #2e2617; color: #f0c98a; } }
-  .lang { text-align: end; font-size: 14px; margin: 0 0 16px; }
+  .lang { text-align: center; margin: 32px 0 0; }
+  .lang a {
+    display: inline-block; padding: 8px 18px; border: 1px solid var(--line); border-radius: 999px;
+    font-size: 14px; font-weight: 600; color: var(--brand); text-decoration: none; background: var(--surface);
+  }
+  .lang a:hover { border-color: var(--brand); }
   footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-soft); }
 </style>
 </head>
 <body>
 <div class="wrap">
-
-<nav class="lang"><a href="./he/terms.html" hreflang="he" lang="he">עברית</a></nav>
 
 <h1>Terms of Service</h1>
 <p class="meta">EngApp &middot; Last updated 4 December 2026</p>
@@ -99,6 +102,8 @@
 <footer>
   <a href="./">EngApp</a> &middot; <a href="./privacy.html">Privacy Policy</a>
 </footer>
+
+<nav class="lang"><a href="./he/terms.html" hreflang="he" lang="he">עברית</a></nav>
 
 </div>
 </body>
